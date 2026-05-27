@@ -1,6 +1,6 @@
 # test-injection
 
-A simple Node.js utility library.
+A simple Node.js utility library used to test SafeClone's security scanners.
 
 ## Installation
 
